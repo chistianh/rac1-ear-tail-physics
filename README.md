@@ -1,9 +1,9 @@
 # Ear & Tail Physics (R&C1)
 
-A native mod for [OpenRAC](https://openrac.dev)'s port of **Ratchet & Clank (PAL)**, the first
-game. Ratchet's ears and tail get physics of their own, in the style of KawaiPhysics: they bend
-from the base, trail behind when he runs, flop when he lands and shake in the wind. Everything is
-added on top of the game's own animation. It is purely visual: the game doesn't notice.
+A native mod for [OpenRAC](https://openrac.dev)'s port of **Ratchet & Clank (PAL and NTSC-U)**, the
+first game. Ratchet's ears and tail get physics of their own, in the style of KawaiPhysics: they
+bend from the base, trail behind when he runs, flop when he lands and shake in the wind. Everything
+is added on top of the game's own animation. It is purely visual: the game doesn't notice.
 
 It is the Ratchet & Clank 1 sibling of
 [Ear & Tail Physics](https://github.com/chistianh/rac2-ear-tail-physics) for Going Commando:
@@ -31,8 +31,8 @@ launcher downloads the right build for your computer and offers updates.
 
 ## What it needs
 
-- OpenRAC with the mod interface 1.35 or later, Ratchet & Clank **PAL** (other regions are not
-  supported yet).
+- OpenRAC with the mod interface 1.35 or later, Ratchet & Clank **PAL** (SCES-50916) or **NTSC-U**
+  (SCUS-97199). The Japanese disc is not supported yet.
 - The mod ships no game data. It reads Ratchet's skeleton from the model that the OpenRAC extractor
   took from your own disc (`moby_0.glb`). Without it, the mod does nothing.
 - Works together with other mods that pose Ratchet, such as Lock Strafe: their joint changes add
@@ -61,12 +61,12 @@ Made with the help of Claude (an AI assistant). Licence: GPL-3.0-or-later.
 
 # Físicas de orejas y cola (R&C1)
 
-Mod nativo para el port de **Ratchet & Clank (PAL)**, el primero, de OpenRAC. Las orejas y la cola
-de Ratchet tienen físicas propias, al estilo de KawaiPhysics: se doblan desde la base, se quedan
-atrás al correr, rebotan al caer y se mueven con el viento. Todo va encima de la animación del
-juego. Solo se ve: el juego no se entera. Es el hermano para R&C1 de
-[Ear & Tail Physics](https://github.com/chistianh/rac2-ear-tail-physics) de Going Commando: un mod
-aparte para que cada jugador elija en qué juegos lo quiere.
+Mod nativo para el port de **Ratchet & Clank (PAL y NTSC-U)**, el primero, de OpenRAC. Las orejas y
+la cola de Ratchet tienen físicas propias, al estilo de KawaiPhysics: se doblan desde la base, se
+quedan atrás al correr, rebotan al caer y se mueven con el viento. Todo va encima de la animación
+del juego. Solo se ve: el juego no se entera. Es el hermano para R&C1 de [Ear & Tail
+Physics](https://github.com/chistianh/rac2-ear-tail-physics) de Going Commando: un mod aparte para
+que cada jugador elija en qué juegos lo quiere.
 
 - **Inercia:** al arrancar, frenar, girar o saltar, orejas y cola se quedan atrás y vuelven.
 - **Viento al correr:** cuanto más rápido va, más hacia atrás se van, con un ligero temblor en las
@@ -78,4 +78,5 @@ aparte para que cada jugador elija en qué juegos lo quiere.
 - El mod no trae datos del juego: lee el esqueleto de Ratchet del modelo que el extractor de OpenRAC
   sacó de tu disco. Funciona junto a otros mods que mueven a Ratchet, como Lock Strafe.
 - De momento también sopla bajo techo, y una oreja puede tocar la cabeza al caer de golpe.
-- Solo PAL. Hecho con ayuda de Claude (una IA). Licencia GPL-3.0-or-later.
+- Discos PAL y NTSC-U (el japonés aún no). Hecho con ayuda de Claude (una IA). Licencia
+  GPL-3.0-or-later.
